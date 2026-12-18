@@ -60,6 +60,7 @@ h2{font-size:clamp(42px,4vw,58px);margin-bottom:25px}
 .intro-text p,.gather-copy>p:not(.eyebrow),.social-copy>p{color:#526a59;line-height:1.9}
 .sun-icon{font-size:43px;line-height:1;color:#df9d18}
 .arrow-link{display:inline-flex;align-items:center;gap:25px;border-bottom:1px solid #dfc7a6;padding-bottom:10px;font-size:10px;letter-spacing:.08em;font-weight:700}
+.intro-content .arrow-link{color:#b51f2d}
 .community-banner{padding:0 0 90px}
 .community-banner img{display:block;width:100%;height:auto}
 .work{background:radial-gradient(ellipse at 8% 12%,rgba(246,190,61,.19),transparent 34%),radial-gradient(ellipse at 92% 82%,rgba(191,35,48,.08),transparent 35%),#fff6e2}
