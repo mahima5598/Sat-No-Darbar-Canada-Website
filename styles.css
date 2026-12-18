@@ -54,6 +54,7 @@ h1 em,h2 em,.gather-quote em{font-weight:400;color:#39734e}
 .section-index{font-size:9px;color:#738576;letter-spacing:.13em;margin-top:90px}
 h2{font-size:clamp(42px,4vw,58px);margin-bottom:25px}
 .intro-content h2 em,.section-heading h2 em,.gather-copy h2 em,.social h2 em{color:#39734e}
+.gather-copy h2 em,.gather-quote em{color:#b51f2d}
 .intro-text{display:flex;align-items:start;gap:26px;max-width:580px;margin:32px 0}
 .intro-text p,.gather-copy>p:not(.eyebrow),.social-copy>p{color:#526a59;line-height:1.9}
 .sun-icon{font-size:43px;line-height:1;color:#df9d18}
@@ -82,7 +83,6 @@ h2{font-size:clamp(42px,4vw,58px);margin-bottom:25px}
 .gather-art-inner{border:1px solid rgba(36,91,70,.28);height:100%;min-height:425px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;padding:30px;color:#245b46;background:radial-gradient(ellipse at center,#fff4d4 0%,#f2dfb6 100%)}
 .gather-star{font-size:40px;line-height:1;color:#39734e}
 .gather-quote{font-family:var(--serif);font-size:clamp(42px,4.5vw,62px);line-height:1.06}
-.gather-quote em{color:#39734e}
 .gather-art-footer{font-size:8px;font-weight:700;letter-spacing:.17em}
 .gather-copy>p:not(.eyebrow){max-width:450px}
 .gather-note{display:flex;gap:18px;border-top:1px solid #ddd3bd;border-bottom:1px solid #ddd3bd;margin:29px 0;padding:19px 0}
