@@ -85,6 +85,8 @@ h2{font-size:clamp(42px,4vw,58px);margin-bottom:25px}
 .gather-quote{font-family:var(--serif);font-size:clamp(42px,4.5vw,62px);line-height:1.06}
 .gather-art-footer{font-size:8px;font-weight:700;letter-spacing:.17em}
 .gather-copy>p:not(.eyebrow){max-width:450px}
+.gather-copy .button-dark{background:#a91f2d}
+.gather-copy .button-dark:hover{background:#711721}
 .gather-note{display:flex;gap:18px;border-top:1px solid #ddd3bd;border-bottom:1px solid #ddd3bd;margin:29px 0;padding:19px 0}
 .note-icon{font-size:24px}
 .gather-note strong{font-family:var(--serif);font-size:17px;font-weight:400}
