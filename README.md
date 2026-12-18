@@ -7,6 +7,7 @@ Open `index.html` in a browser, or serve this directory with any static web serv
 ## Updating the site
 
 - Edit the text and social links in `index.html` as details change.
+- Community images are stored in `image/`; update the image paths and descriptions in `index.html` when replacing them.
 - Update the gatherings section when event dates and locations are confirmed.
 - The donation button directs visitors to Facebook to ask about giving. Replace this link with a verified donation provider when one is ready; the site does not process payments.
 - Customize the colors and layout in `styles.css`.
