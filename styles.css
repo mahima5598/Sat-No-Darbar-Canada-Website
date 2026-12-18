@@ -69,7 +69,7 @@ h2{font-size:clamp(42px,4vw,58px);margin-bottom:25px}
 .community-banner .container{width:min(1600px,calc(100% - 40px))}
 .community-banner a{display:block;overflow-x:auto}
 .poster-frame{display:block;min-width:640px;overflow:hidden}
-.community-banner img{display:block;width:140%;max-width:none;height:auto;margin-left:-20%}
+.community-banner img{display:block;width:146%;max-width:none;height:auto;margin-left:-23%}
 .poster-hint{margin:10px 0 0;text-align:center;color:#526a59;font-size:11px}
 .poster-swipe{display:none}
 @media(max-width:679px){.poster-swipe{display:inline}}
