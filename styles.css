@@ -51,7 +51,8 @@ h1 em,h2 em,.gather-quote em{font-weight:400;color:#39734e}
 .hero-bottom{display:flex;justify-content:space-between;border-top:1px solid #c78631;padding:19px 0;color:#673541;font-size:9px;letter-spacing:.13em;font-weight:700;position:relative;z-index:1}
 .section{padding:115px 0}
 .intro-grid{display:grid;grid-template-columns:1fr 2fr;gap:40px}
-.section-index{font-size:9px;color:#738576;letter-spacing:.13em;margin-top:90px}
+.trishul{display:block;width:75px;height:auto;margin:35px 0 0 26px;mix-blend-mode:multiply}
+.section-index{font-size:9px;color:#738576;letter-spacing:.13em;margin-top:35px}
 h2{font-size:clamp(42px,4vw,58px);margin-bottom:25px}
 .intro-content h2 em,.section-heading h2 em,.gather-copy h2 em,.social h2 em{color:#39734e}
 .intro-content h2 em{color:#b51f2d}
@@ -133,6 +134,7 @@ h2{font-size:clamp(42px,4vw,58px);margin-bottom:25px}
   .section{padding:75px 0}
   .community-banner{padding-bottom:60px}
   .intro-grid{grid-template-columns:1fr;gap:10px}
+  .trishul{width:38px;margin:0 0 24px}
   .section-index{display:none}
   .section-heading{align-items:start;flex-direction:column;gap:20px}
   .work-grid{grid-template-columns:1fr}
