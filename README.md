@@ -1,6 +1,6 @@
 # Sat No Darbar Canada
 
-A responsive static website for a Hindu community devoted to the Goddess, sharing its spirit of prayer, service, and togetherness.
+A responsive static website for the Canadian Hindu community Sat No Darbar Canada, devoted to Chehar Jogni Maa and sharing its spirit of prayer, service, and togetherness.
 
 Open `index.html` in a browser, or serve this directory with any static web server. No build step or dependencies are required.
 
