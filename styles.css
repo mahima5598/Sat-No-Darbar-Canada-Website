@@ -45,7 +45,7 @@ h1 em,h2 em,.gather-quote em{font-weight:400;color:#39734e}
 .hero h1 em{color:#b51f2d}
 .hero-description{max-width:420px;color:#4a356a;font-size:15px;line-height:1.8}
 .hero-actions{display:flex;align-items:center;gap:30px;margin-top:33px;flex-wrap:wrap}
-.hero-actions .button{background:#a91f2d;color:#d9f5d1}
+.hero-actions .button{background:#a91f2d;color:var(--temple-green)}
 .hero-actions .button:hover{background:#711721}
 .text-link{font-size:11px;font-weight:700}
 .hero-art{display:flex;align-items:center;justify-content:center;padding-bottom:50px;position:relative;z-index:1}
