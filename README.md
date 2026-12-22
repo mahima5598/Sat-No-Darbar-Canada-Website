@@ -7,6 +7,7 @@ Open `index.html` in a browser, or serve this directory with any static web serv
 ## Updating the site
 
 - Edit the text and social links in `index.html` as details change.
+- Visitors can choose English, Gujarati, Hindi, or Canadian French from the language menu in the header.
 - Community images are stored in `image/`; update the image paths and descriptions in `index.html` when replacing them.
 - Event gallery photos can be added as `image/events/event-01.jpg`, `image/events/event-02.jpg`, and `image/events/event-03.jpg`; replace the matching placeholder cards in `index.html`.
 - Update the gatherings section when event dates and locations are confirmed.
