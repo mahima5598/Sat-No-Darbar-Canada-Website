@@ -15,3 +15,13 @@ navigation.addEventListener('click', (event) => {
 });
 
 document.querySelector('#year').textContent = new Date().getFullYear();
+
+const eventGallery = document.querySelector('.event-gallery');
+const galleryToggle = document.querySelector('.event-gallery__toggle');
+
+galleryToggle.addEventListener('click', () => {
+  const isPaused = galleryToggle.getAttribute('aria-pressed') === 'true';
+  galleryToggle.setAttribute('aria-pressed', String(!isPaused));
+  galleryToggle.textContent = isPaused ? 'Pause gallery' : 'Play gallery';
+  eventGallery.classList.toggle('is-paused', !isPaused);
+});
